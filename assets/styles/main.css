@@ -1,0 +1,148 @@
+@import "reset.css";
+
+:root {
+  --backgroungColor: "#ffffff";
+  --primaryColor: 31, 32, 35;
+  --secondaryColor: 26, 115, 232;
+}
+
+body {
+  background-color: var(--backgroungColor);
+  height: 100vh;
+  position: relative;
+  font-family: Arial;
+}
+main {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  margin: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#logo {
+  height: 100px;
+  width: 300px;
+}
+form {
+  width: 40vw;
+  height: 2rem;
+}
+#search-box {
+  background-color: transparent;
+  border-radius: 2rem;
+  height: 2.5rem;
+  box-shadow: 0 1px 6px 0 rgba(var(--primaryColor), 0.3);
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  align-items: center;
+  gap: 1rem;
+}
+#search-box input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+}
+#search-tools {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+button[type="submit"] {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.icon-parent {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+.icon-parent img {
+  width: 100%;
+  height: 100%;
+}
+
+div#add-shortcut {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: transparent;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  cursor: pointer;
+  font-size: small;
+  margin-top: 1rem;
+}
+div#add-shortcut:hover {
+  background-color: rgba(var(--primaryColor), 0.1);
+}
+
+div#add-icon {
+  background-color: rgba(var(--primaryColor), 0.05);
+  padding: 0.5rem;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 2.5rem;
+  width: 2.5rem;
+}
+
+div#add-shortcut:hover div#add-icon {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+#customize-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(var(--secondaryColor), 1);
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 1px 2px;
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  padding: 0.5rem;
+  font-size: small;
+  border-radius: 1rem;
+  cursor: pointer;
+  background-color: var(--backgroungColor);
+}
+#customize-box:hover {
+  background-color: rgba(var(--primaryColor), 0.1);
+}
+
+/* responsive */
+@media only screen and (max-width: 1025px) {
+  form {
+    width: 60vw;
+  }
+}
+@media only screen and (max-width: 426px) {
+  form {
+    width: 80vw;
+  }
+}
+@media only screen and (max-width: 376px) {
+  form {
+    width: 95vw;
+  }
+}
+@media only screen and (max-width: 321px) {
+  form {
+    width: 95vw;
+  }
+}
